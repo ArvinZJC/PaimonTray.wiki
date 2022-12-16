@@ -1,3 +1,5 @@
+_This will be moved to the app site once available._
+
 ## Cookie names that should be contained in the cookies
 
 - `ltuid` and `ltoken`
